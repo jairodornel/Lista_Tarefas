@@ -1,0 +1,118 @@
+body {
+  /* 1. Define a imagem de origem */
+  background-image: url('Backgraund.png');
+
+  /* 2. Impede que a imagem se repita como um mosaico */
+  background-repeat: no-repeat;
+
+  /* 3. Centraliza a imagem na horizontal e vertical */
+  background-position: center;
+
+  /* 4. A "mágica": faz a imagem cobrir todo o espaço disponível */
+  background-size: cover;
+
+  /* 5. Garante que o fundo ocupe no mínimo a altura total da tela */
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  
+} 
+
+
+#global {
+      
+    background-color: white;
+    padding: 70px;
+    padding-top: 42px;
+    display: block; 
+    margin: 20px; 
+    border-radius: 27px;
+
+}
+
+* {
+  /* Tipografia */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #4F4F4F;
+  font-size: 18px;
+  
+  
+}
+ul {
+  list-style-type: none;
+  margin: 0; 
+  padding: 0; 
+  width: 400px 
+}
+span {
+
+    font-weight: bold; 
+    font-size: 21px;
+    color: #4F4F4F;
+    
+}
+
+label {
+
+    font-weight: bold; 
+    font-size: 21px;
+    color: #4F4F4F;
+    
+}
+
+h1 {
+
+    font-size: 32px;
+    color: #4F4F4F;
+}
+
+button {
+
+    background-color: white; 
+    border-radius: 5px;
+    border: 1.5px solid gray; 
+    width: 35px;
+    height: 35px;  
+    cursor: pointer;
+    
+
+}
+
+
+
+   button:hover {
+
+    background-color: #d3d3d3 ;
+   }
+
+   hr{
+    color: #d3d3d3 ; 
+   }
+
+   li {
+  display: flex;
+  align-items: center;
+  width: 100%; /* Garante que a linha ocupe todo o espaço da lista */
+}
+
+/* Supondo que o seu texto esteja dentro de um <span> */
+li span {
+  flex-grow: 1;    /* Faz o texto "esticar" e ocupar todo o espaço disponível */
+  text-align: left; /* Garante que o texto comece na esquerda */
+}
+
+li button {
+  flex-shrink: 0;  /* Impede que o botão seja "esmagado" se o texto for longo */
+  margin-left: 20px; /* Garante um espaço mínimo entre texto e botão */
+}
+
+
+.ris {
+    text-decoration: line-through;
+    color: gray; /* Opcional: deixa o texto cinza para dar mais destaque */
+    
+}
+
